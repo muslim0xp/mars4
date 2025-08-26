@@ -1,0 +1,206 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap");
+* {
+  font-family: "Inter", sans-serif;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.navbar {
+  padding: 30px 60px;
+  box-shadow: 0 10px 10px gray;
+}
+.navbar .container {
+  max-width: 100%;
+  margin: 0 auto;
+}
+.navbar .container .wrapper .nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  text-align: center;
+}
+.navbar .container .wrapper .nav ul {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  text-align: center;
+  gap: 70px;
+  list-style: none;
+  font-size: 24px;
+  transition: 0.3s;
+}
+.navbar .container .wrapper .nav ul :hover {
+  color: red;
+  border-bottom: 3px solid red;
+}
+.navbar .container .wrapper .nav ul li {
+  display: flex;
+  align-items: center;
+  transition: 0.3s;
+}
+.navbar .container .wrapper .nav ul a {
+  text-decoration: none;
+  color: #BCAAAA;
+}
+.navbar .container .wrapper .nav button {
+  width: 219px;
+  height: 63px;
+  top: 48px;
+  left: 1007px;
+  opacity: 1;
+  border-radius: 20px;
+  border-width: 3px;
+  font-size: 24px;
+  color: #EF400F;
+  background-color: white;
+  border-color: #EF400F;
+  transition: 0.4s;
+}
+.navbar .container .wrapper .nav button:hover {
+  background-color: #EF400F;
+  color: #FFFFFF;
+  border: none;
+}
+
+.sarlavha {
+  padding: 50px 30px;
+}
+.sarlavha .container-s {
+  max-width: 100%;
+  margin: 0 auto;
+}
+.sarlavha .container-s .wrapper-s {
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  margin-top: 20px;
+}
+.sarlavha .container-s .wrapper-s .div1 {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #0D0C5C;
+}
+.sarlavha .container-s .wrapper-s .div2 {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.sarlavha .container-s .wrapper-s .div3 {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #EF400F;
+}
+.sarlavha .container-s .wrapper-s input {
+  width: 386px;
+  height: 63px;
+  top: 216px;
+  left: 444px;
+  opacity: 1;
+  border-radius: 20px;
+  background-color: black;
+  font-size: 24px;
+  border: none;
+  color: white;
+  padding-left: 20px;
+}
+.sarlavha .container-s .wrapper-s button {
+  width: 116px;
+  height: 63px;
+  top: 216px;
+  left: 852px;
+  opacity: 1;
+  border-radius: 20px;
+  background-color: #0D0D5B;
+  border: none;
+  transition: 0.3s;
+}
+.sarlavha .container-s .wrapper-s button:hover {
+  background-color: #EF400F;
+  color: white;
+}
+.sarlavha .container-s .wrapper-s button p {
+  font-size: 24px;
+  color: #FFFFFF;
+}
+
+.cardlar {
+  margin: 0 auto;
+}
+.cardlar .container {
+  max-width: 1440px;
+  margin-left: 60px;
+}
+.cardlar .container .wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  flex-wrap: wrap;
+  gap: 30px;
+  margin-top: 50px;
+}
+.cardlar .container .wrapper .card1 {
+  width: 290px;
+  height: 290px;
+  top: 396px;
+  left: 97px;
+  box-shadow: 0px 4px 13.3px 0px rgba(0, 0, 0, 0.2509803922);
+  margin-top: 10px;
+  opacity: 1;
+  border-radius: 30px;
+  transition: 0.5s;
+}
+.cardlar .container .wrapper .card1:hover {
+  transform: scale(1.11);
+  box-shadow: 0px 4px 13.3px 0px rgba(0, 0, 0, 0.2509803922);
+}
+.cardlar .container .wrapper .card1 h1 {
+  font-size: 15px;
+  font-family: "Inter", sans-serif;
+}
+.cardlar .container .wrapper .card1 .klav {
+  color: rgba(0, 0, 0, 0.3294117647);
+  font-size: 15px;
+}
+.cardlar .container .wrapper .card1 .img1 {
+  margin-top: 30px;
+  opacity: 1;
+}
+.cardlar .container .wrapper .card1 .son {
+  margin-top: 30px;
+  color: rgba(0, 0, 0, 0.7490196078);
+  font-size: 13px;
+}
+.cardlar .container .wrapper .card1 .son1 {
+  margin-top: 30px;
+  color: rgba(0, 0, 0, 0.7490196078);
+  font-size: 10px;
+}
+.cardlar .container .wrapper .card1 .coin {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  font-size: 16px;
+  color: rgba(0, 0, 0, 0.6705882353);
+  margin-top: 20px;
+}
+
+.futter .container {
+  width: 100%;
+  margin: 0 auto;
+}
+.futter .container .wrapper {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 100px;
+  height: 65px;
+  margin-top: 30px;
+  box-shadow: 0px 4px 17.9px 0px rgba(0, 0, 0, 0.2509803922);
+}
+.futter .container .wrapper a {
+  color: #000000;
+}/*# sourceMappingURL=stayle.css.map */
